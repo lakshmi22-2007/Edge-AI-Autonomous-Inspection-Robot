@@ -1,0 +1,18 @@
+waypoints:
+  - name: point_1
+    image: data/point_1.jpg
+  - name: point_2
+    image: data/point_2.jpg
+
+safety_rules:
+  gauge_pressure:
+    threshold: 80.0
+    unit: PSI
+    message: "Pressure exceeds safe limit"
+  obscured_sign:
+    keywords: ["DO NOT OPERATE","OUT OF SERVICE","DANGER"]
+    max_occlusion_percent: 30
+
+alert:
+  endpoint: "https://central.server.example/alerts"
+  api_key: "REPLACE_ME"

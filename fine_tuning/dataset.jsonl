@@ -1,0 +1,3 @@
+{"prompt": "Inspect the gauge and report whether the pressure exceeds safe limits.", "completion": "Pressure reading: 120 PSI. Status: CRITICAL (exceeds 80 PSI)."}
+{"prompt": "Read the safety tag on the equipment and report the status.", "completion": "Tag reads: OUT OF SERVICE. Action: Do not operate, notify maintenance."}
+{"prompt": "Extract serial number and confirm inventory record.", "completion": "Serial: SN-AB12-345678. Matched inventory record: OK."}

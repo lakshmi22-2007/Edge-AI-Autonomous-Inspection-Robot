@@ -1,0 +1,9 @@
+opencv-python
+Pillow
+pyyaml
+requests
+torch
+transformers
+# Optional for Paddle development (Paddle Lite deployment varies by platform)
+# paddlepaddle
+# paddleocr
